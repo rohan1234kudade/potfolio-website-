@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Frame With Two Rows</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #020617;
+}
+.frame-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.frame-row {
+    flex: 1;
+    border: 2px solid #111827;
+}
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.top-label {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.9);
+    color: #e5e7eb;
+    font-size: 0.8rem;
+}
+</style>
+</head>
+<body>
+<div class="top-label">Frame split row-wise into equal halves</div>
+<div class="frame-container">
+    <div class="frame-row">
+        <iframe src="friend.html" title="Friends List"></iframe>
+    </div>
+    <div class="frame-row">
+        <iframe src="image.html" title="Favourite Basketball Photo"></iframe>
+    </div>
+</div>
+</body>
+</html>
+

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prompt Name Form</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #4f46e5, #020617);
+    color: #e5e7eb;
+}
+.wrapper {
+    background: rgba(15, 23, 42, 0.96);
+    border-radius: 18px;
+    padding: 26px 26px 22px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.8);
+    max-width: 420px;
+    width: 100%;
+}
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+}
+p {
+    font-size: 0.9rem;
+    color: #9ca3af;
+    margin-bottom: 14px;
+}
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+label {
+    font-size: 0.85rem;
+}
+input {
+    border-radius: 10px;
+    border: 1px solid #4b5563;
+    padding: 9px 10px;
+    font-size: 0.95rem;
+    background: #020617;
+    color: #f9fafb;
+}
+input[readonly] {
+    cursor: not-allowed;
+    background: #020617;
+}
+button {
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 999px;
+    border: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    background: linear-gradient(135deg, #f97316, #facc15);
+    color: #111827;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(249, 115, 22, 0.5);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 16px 34px rgba(249, 115, 22, 0.7);
+}
+button:active {
+    transform: translateY(1px);
+}
+.hint {
+    margin-top: 8px;
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+    <h1>Enter Your Name</h1>
+    <p>The user is not allowed to type directly in the boxes. Values are taken only from prompt boxes.</p>
+    <form onsubmit="return false;">
+        <div class="field">
+            <label for="firstName">First Name</label>
+            <input id="firstName" type="text" readonly>
+        </div>
+        <div class="field">
+            <label for="lastName">Last Name</label>
+            <input id="lastName" type="text" readonly>
+        </div>
+        <button type="button" onclick="fillNames()">Enter Name Using Prompt</button>
+        <p class="hint">Click the button. Provide First Name and Last Name in the prompt boxes. The entered values are then displayed in the textboxes.</p>
+    </form>
+</div>
+<script>
+function fillNames() {
+    var first = prompt("Enter your first name:");
+    if (first === null) {
+        return;
+    }
+    var last = prompt("Enter your last name:");
+    if (last === null) {
+        return;
+    }
+    document.getElementById("firstName").value = first;
+    document.getElementById("lastName").value = last;
+}
+</script>
+</body>
+</html>
+

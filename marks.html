@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Marks Table</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #22c55e, #16a34a, #14532d);
+    color: #0f172a;
+}
+.card {
+    background: #f9fafb;
+    border-radius: 18px;
+    padding: 24px 26px 22px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.45);
+    max-width: 520px;
+    width: 100%;
+}
+h1 {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+p {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-bottom: 14px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 6px;
+    font-size: 0.95rem;
+}
+th, td {
+    border: 1px solid #e5e7eb;
+    padding: 8px 10px;
+    text-align: center;
+}
+th {
+    background: #065f46;
+    color: #ecfdf5;
+}
+tbody tr:nth-child(even) {
+    background: #ecfdf5;
+}
+tbody tr:nth-child(odd) {
+    background: #f9fafb;
+}
+.total-row {
+    font-weight: 600;
+}
+</style>
+</head>
+<body>
+<div class="card">
+    <h1>Last Semester Marks</h1>
+    <p>Marks obtained in all subjects of the last semester.</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Maximum Marks</th>
+                <th>Marks Obtained</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>C Programming</td>
+                <td>100</td>
+                <td>86</td>
+            </tr>
+            <tr>
+                <td>Data Structures</td>
+                <td>100</td>
+                <td>88</td>
+            </tr>
+            <tr>
+                <td>Database Systems</td>
+                <td>100</td>
+                <td>81</td>
+            </tr>
+            <tr>
+                <td>Web Technologies</td>
+                <td>100</td>
+                <td>90</td>
+            </tr>
+            <tr class="total-row">
+                <td>Total</td>
+                <td>400</td>
+                <td>345</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+</body>
+</html>
+
